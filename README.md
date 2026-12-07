@@ -14,7 +14,7 @@ The program was formerly called FOP Helper.
 
 **Version 1.0.** [FOP-Clerk-1.0.exe](https://github.com/drugoj00/fop-clerk/releases/download/v1.0/FOP-Clerk-1.0.exe) · [Releases](https://github.com/drugoj00/fop-clerk/releases)
 
-SHA-256: `06c6885b1cedf50786a310be04124057b0717c3afd09191252408e63b7c8c420`
+SHA-256: `942fcf12e8e20caa5f2efcb66308a24fbc5e4185858e785b39b30438f5fb7fb5`
 
 The installer is not yet signed with a publisher certificate: Windows may show a SmartScreen warning ("Unknown publisher"). Press "More info", then "Run anyway". Administrator rights are not needed to install.
 
@@ -42,7 +42,9 @@ Sign in to the DPS electronic cabinet with your key (the password stays in memor
 
 Interface in Ukrainian, Russian and English, light and dark themes
 
-### Pro version (being prepared, cannot be bought yet, these features are locked for now)
+### Pro version: 200 UAH a month or 2000 UAH a year (up to 5 FOPs, one computer)
+
+Bought inside the program: Help, Pro licence, Buy or renew Pro. [Price, terms of sale and refund](https://drugoj00.github.io/fop-clerk-offer.html) (in Ukrainian).
 
 Several FOPs in one program
 
@@ -72,7 +74,7 @@ Logo, signature and a payment QR code on invoices
 
 ## Requirements and limits
 
-- The free part is for one FOP; the Pro version cannot be bought yet
+- The free part is for one FOP; more FOPs and the paid features need Pro
 - Windows 10 (1809 or newer) or Windows 11, 64-bit; not from the Microsoft Store
 - Internet is needed to check forms and to work with banks and the DPS cabinet; signing in to the cabinet needs Google Chrome, updating report schemas needs 7-Zip
 - The program only prepares files: signing with a qualified electronic signature and filing are done by hand in the DPS electronic cabinet. Check every report before filing; the program is not tax advice
