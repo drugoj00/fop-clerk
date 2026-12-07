@@ -18,7 +18,7 @@ SHA-256: `065deba60be0bc7cb0d29d03aaf99ab8f81642ea789e79ca9986a89c67e22bcc`
 
 The installer is not yet signed with a publisher certificate: Windows may show a SmartScreen warning ("Unknown publisher"). Press "More info", then "Run anyway". Administrator rights are not needed to install.
 
-## What's new in 1.0
+## Features
 
 Profile of the sole proprietor (single tax group 1-3 or the general system, VAT payer, employees)
 
