@@ -14,7 +14,7 @@ The program was formerly called FOP Helper.
 
 **Version 1.0.** [FOP-Clerk-1.0.exe](https://github.com/drugoj00/fop-clerk/releases/download/v1.0/FOP-Clerk-1.0.exe) · [Releases](https://github.com/drugoj00/fop-clerk/releases)
 
-SHA-256: `065deba60be0bc7cb0d29d03aaf99ab8f81642ea789e79ca9986a89c67e22bcc`
+SHA-256: `06c6885b1cedf50786a310be04124057b0717c3afd09191252408e63b7c8c420`
 
 The installer is not yet signed with a publisher certificate: Windows may show a SmartScreen warning ("Unknown publisher"). Press "More info", then "Run anyway". Administrator rights are not needed to install.
 
@@ -22,23 +22,43 @@ The installer is not yet signed with a publisher certificate: Windows may show a
 
 Profile of the sole proprietor (single tax group 1-3 or the general system, VAT payer, employees)
 
-Free for one FOP; a Pro version for several FOPs in one program is being prepared
-
-Reports from your journal: single tax declarations with the SSC appendix, general system, employer package, VAT calculation; XML is checked against the official schema
+Reports from your journal: single tax declarations with the SSC appendix, general system, VAT calculation; XML is checked against the official schema
 
 177 forms of the DPS cabinet with appendices, tax invoices included: profile data is filled in for you, codes are picked from reference lists
 
 Before saving, the form edition is compared with the public form list of the DPS cabinet, and the program warns about a different edition
 
-Bank statement with your own key (PrivatBank, monobank, PUMB; read only) or from a CSV file
+Invoices, acts and delivery notes as PDF with the details from your profile
+
+Statements from a CSV file, and from the bank with your own key (PrivatBank, monobank, PUMB; read only) once, up to a month
 
 Fixed asset register with depreciation and the income and expense book for the general system
 
 Single tax income limit control, calendar of deadlines and reminders at startup
 
+All your data in one backup file, restore, and a daily backup to a folder of your choice
+
 Sign in to the DPS electronic cabinet with your key (the password stays in memory only) and fill the profile from the cabinet
 
 Interface in Ukrainian, Russian and English, light and dark themes
+
+### Pro version (being prepared, cannot be bought yet, these features are locked for now)
+
+Several FOPs in one program
+
+Unlimited bank statements with your key and a daily bank check
+
+Reporting for employees
+
+Deadline reminders by Telegram and email, even when the program is closed
+
+Income limit forecast: will it last to the end of the year
+
+Foreign currency income at the NBU rate
+
+Income book in Excel and PDF
+
+Logo, signature and a payment QR code on invoices
 
 ## Screenshots
 
@@ -52,12 +72,12 @@ Interface in Ukrainian, Russian and English, light and dark themes
 
 ## Requirements and limits
 
-- Free version: one FOP. The Pro version for several FOPs cannot be bought yet
+- The free part is for one FOP; the Pro version cannot be bought yet
 - Windows 10 (1809 or newer) or Windows 11, 64-bit; not from the Microsoft Store
 - Internet is needed to check forms and to work with banks and the DPS cabinet; signing in to the cabinet needs Google Chrome, updating report schemas needs 7-Zip
 - The program only prepares files: signing with a qualified electronic signature and filing are done by hand in the DPS electronic cabinet. Check every report before filing; the program is not tax advice
 - Documents prepared by the program, report row captions and form fields are in Ukrainian only
-- Banks need your own access key from the bank; PrivatBank and PUMB have been tested, monobank not yet
+- Banks need your own access key from the bank; PrivatBank, PUMB and monobank connections have been tested; reading real monobank transactions is not tested yet
 - Not verified yet: uploading a tax invoice and declarations to the cabinet, legal wording of the hints for every group and case, installation on all Windows editions
 
 ## Support the project

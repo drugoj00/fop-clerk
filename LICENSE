@@ -3,13 +3,13 @@ Copyright (c) 2026 drugoj00. All rights reserved. / Усі права захищ
 https://drugoj00.github.io/
 
 Languages: English | Українська | Русский.
-Version of this text: 2 (07.12.2026). If translations differ, the English text applies.
+Version of this text: 3 (07.12.2026). If translations differ, the English text applies.
 
 ======================================================================
 ENGLISH
 ======================================================================
 
-1. What you get. FOP Clerk, formerly FOP Helper (the "Program"), is free of charge with one sole proprietor (FOP) profile, including for the accounting of your own business. Working with several FOPs needs a paid Pro licence, which is not available yet. It contains no advertising. You may install it on your own computers.
+1. What you get. FOP Clerk, formerly FOP Helper (the "Program"), has a free part for one sole proprietor (FOP) profile, which may be used including for the accounting of your own business. Several FOPs and the features marked Pro in the Program need a paid Pro licence, which is not available yet. It contains no advertising. You may install it on your own computers.
 
 2. Ownership. The Program is protected by copyright. All rights not expressly granted here are reserved by the author. The source code is not published and no license to it is granted.
 
@@ -19,11 +19,11 @@ ENGLISH
 
 5. Your data and your responsibility. The Program only helps to prepare tax documents from the data you enter. It does not give tax or legal advice, signs nothing and submits nothing. You are solely responsible for the data, for checking every document before filing it, and for following the laws of your country. The author is not responsible for how you use the Program.
 
-6. Third-party components. The Program uses third-party components under their own licenses, which stay in force and are not limited by this text: Qt for Python / PySide6 (LGPL-3.0, https://doc.qt.io/qtforpython-6/), lxml (BSD-3-Clause, https://lxml.de), Playwright for Python (Apache-2.0, https://playwright.dev/python/), Python (PSF License, https://docs.python.org/3/license.html), cryptography (Apache-2.0 or BSD-3-Clause, https://cryptography.io), PyInstaller (GPL-2.0 with the bootloader exception, https://pyinstaller.org). Components used from your computer at your request keep their own licenses too: Google Chrome and 7-Zip (LGPL, https://www.7-zip.org).
+6. Third-party components. The Program uses third-party components under their own licenses, which stay in force and are not limited by this text: Qt for Python / PySide6 (LGPL-3.0, https://doc.qt.io/qtforpython-6/), lxml (BSD-3-Clause, https://lxml.de), Playwright for Python (Apache-2.0, https://playwright.dev/python/), Python (PSF License, https://docs.python.org/3/license.html), cryptography (Apache-2.0 or BSD-3-Clause, https://cryptography.io), openpyxl (MIT, https://openpyxl.readthedocs.io), et_xmlfile (MIT, https://foss.heptapod.net/openpyxl/et_xmlfile), qrcode (BSD-3-Clause, https://github.com/lincolnloop/python-qrcode), PyInstaller (GPL-2.0 with the bootloader exception, https://pyinstaller.org). Components used from your computer at your request keep their own licenses too: Google Chrome and 7-Zip (LGPL, https://www.7-zip.org).
 
 7. No warranty. The Program is provided "as is", without warranty of any kind. To the extent permitted by law, the author is not liable for any damage, data loss, fines or consequences arising from the use of the Program.
 
-8. Network services. The Program contacts external services only for the purposes described in the "About" and settings pages: comparing report forms with the DPS form registry and reading the DPS cabinet when you ask, reading your bank statement with your own key when you ask, and checking for updates on GitHub. Your data is stored only on your computer.
+8. Network services. The Program contacts external services only for the purposes described in the "About" and settings pages: comparing report forms with the DPS form registry and reading the DPS cabinet when you ask, reading your bank statement with your own key when you ask or when you turn on the daily check, getting the exchange rate from the National Bank of Ukraine, sending deadline reminders through your own Telegram bot or mail account when you turn them on, checking a Pro licence key on the licence server when you enter one, and checking for updates on GitHub. Your data is stored on your computer; reminders you turn on contain the deadlines, the FOP name and the last digits of the tax number.
 
 9. Termination. This license ends automatically if you break its terms. Then you must stop using the Program and delete your copies.
 
@@ -33,7 +33,7 @@ ENGLISH
 УКРАЇНСЬКА
 ======================================================================
 
-1. Що ви отримуєте. FOP Clerk, раніше FOP Helper («Програма»), безкоштовний з одним профілем ФОП, зокрема для обліку власної підприємницької діяльності. Для роботи з кількома ФОП потрібна платна ліцензія Pro, яка поки не продається. Реклами в ньому немає. Ви можете встановлювати його на власні комп'ютери.
+1. Що ви отримуєте. FOP Clerk, раніше FOP Helper («Програма»), має безкоштовну частину для одного профілю ФОП, якою можна користуватися зокрема для обліку власної підприємницької діяльності. Для кількох ФОП і функцій, позначених у Програмі як Pro, потрібна платна ліцензія Pro, яка поки не продається. Реклами в ньому немає. Ви можете встановлювати його на власні комп'ютери.
 
 2. Авторські права. Програму захищено авторським правом. Усі права, прямо не надані цим текстом, залишаються за автором. Вихідний код не публікується, ліцензії на нього не надається.
 
@@ -43,11 +43,11 @@ ENGLISH
 
 5. Ваші дані та ваша відповідальність. Програма лише допомагає готувати податкові документи за даними, які ви вводите. Вона не надає податкових чи юридичних консультацій, нічого не підписує й не надсилає. Ви самі повністю відповідаєте за дані, за перевірку кожного документа перед поданням і за дотримання законів своєї країни. Автор не відповідає за те, як ви використовуєте Програму.
 
-6. Сторонні компоненти. Програма використовує сторонні компоненти за їхніми ліцензіями, які залишаються чинними й не обмежуються цим текстом: Qt for Python / PySide6 (LGPL-3.0, https://doc.qt.io/qtforpython-6/), lxml (BSD-3-Clause, https://lxml.de), Playwright for Python (Apache-2.0, https://playwright.dev/python/), Python (PSF License, https://docs.python.org/3/license.html), cryptography (Apache-2.0 or BSD-3-Clause, https://cryptography.io), PyInstaller (GPL-2.0 з винятком для завантажувача, https://pyinstaller.org). Компоненти, які використовуються з вашого комп'ютера на ваш запит, також мають власні ліцензії: Google Chrome і 7-Zip (LGPL, https://www.7-zip.org).
+6. Сторонні компоненти. Програма використовує сторонні компоненти за їхніми ліцензіями, які залишаються чинними й не обмежуються цим текстом: Qt for Python / PySide6 (LGPL-3.0, https://doc.qt.io/qtforpython-6/), lxml (BSD-3-Clause, https://lxml.de), Playwright for Python (Apache-2.0, https://playwright.dev/python/), Python (PSF License, https://docs.python.org/3/license.html), cryptography (Apache-2.0 or BSD-3-Clause, https://cryptography.io), openpyxl (MIT, https://openpyxl.readthedocs.io), et_xmlfile (MIT, https://foss.heptapod.net/openpyxl/et_xmlfile), qrcode (BSD-3-Clause, https://github.com/lincolnloop/python-qrcode), PyInstaller (GPL-2.0 з винятком для завантажувача, https://pyinstaller.org). Компоненти, які використовуються з вашого комп'ютера на ваш запит, також мають власні ліцензії: Google Chrome і 7-Zip (LGPL, https://www.7-zip.org).
 
 7. Відсутність гарантій. Програму надано «як є», без жодних гарантій. У межах, дозволених законом, автор не відповідає за шкоду, втрату даних, штрафи чи наслідки використання Програми.
 
-8. Мережеві сервіси. Програма звертається до зовнішніх сервісів лише для цілей, описаних на сторінках «Про програму» та налаштувань: звірка форм звітності з реєстром форм ДПС і читання кабінету ДПС на ваш запит, отримання виписки з банку за вашим ключем на ваш запит, а також перевірка оновлень на GitHub. Ваші дані зберігаються лише на вашому комп'ютері.
+8. Мережеві сервіси. Програма звертається до зовнішніх сервісів лише для цілей, описаних на сторінках «Про програму» та налаштувань: звірка форм звітності з реєстром форм ДПС і читання кабінету ДПС на ваш запит, отримання виписки з банку за вашим ключем на ваш запит або коли ви ввімкнули щоденну перевірку, отримання курсу Національного банку України, надсилання нагадувань про строки через ваш бот Telegram чи вашу пошту, коли ви їх увімкнули, перевірка ключа ліцензії Pro на сервері ліцензій, коли ви його вводите, а також перевірка оновлень на GitHub. Ваші дані зберігаються на вашому комп'ютері; увімкнені вами нагадування містять строки, назву ФОП і останні цифри податкового номера.
 
 9. Припинення. Ця ліцензія автоматично втрачає чинність, якщо ви порушуєте її умови. Тоді ви маєте припинити користування Програмою й видалити свої копії.
 
@@ -57,7 +57,7 @@ ENGLISH
 РУССКИЙ
 ======================================================================
 
-1. Что вы получаете. FOP Clerk, раньше FOP Helper («Программа»), бесплатен с одним профилем ФОП, в том числе для учёта собственной предпринимательской деятельности. Для работы с несколькими ФОП нужна платная лицензия Pro, которая пока не продаётся. Рекламы в нём нет. Вы можете устанавливать его на собственные компьютеры.
+1. Что вы получаете. FOP Clerk, раньше FOP Helper («Программа»), имеет бесплатную часть для одного профиля ФОП, которой можно пользоваться в том числе для учёта собственной предпринимательской деятельности. Для нескольких ФОП и функций, отмеченных в Программе как Pro, нужна платная лицензия Pro, которая пока не продаётся. Рекламы в нём нет. Вы можете устанавливать его на собственные компьютеры.
 
 2. Авторские права. Программа защищена авторским правом. Все права, прямо не предоставленные этим текстом, остаются за автором. Исходный код не публикуется, лицензия на него не предоставляется.
 
@@ -67,11 +67,11 @@ ENGLISH
 
 5. Ваши данные и ваша ответственность. Программа лишь помогает готовить налоговые документы по введённым вами данным. Она не даёт налоговых или юридических консультаций, ничего не подписывает и не отправляет. Вы сами полностью отвечаете за данные, за проверку каждого документа перед подачей и за соблюдение законов своей страны. Автор не отвечает за то, как вы используете Программу.
 
-6. Сторонние компоненты. Программа использует сторонние компоненты по их лицензиям, которые остаются в силе и не ограничиваются этим текстом: Qt for Python / PySide6 (LGPL-3.0, https://doc.qt.io/qtforpython-6/), lxml (BSD-3-Clause, https://lxml.de), Playwright for Python (Apache-2.0, https://playwright.dev/python/), Python (PSF License, https://docs.python.org/3/license.html), cryptography (Apache-2.0 or BSD-3-Clause, https://cryptography.io), PyInstaller (GPL-2.0 с исключением для загрузчика, https://pyinstaller.org). Компоненты, которые используются с вашего компьютера по вашему запросу, тоже имеют собственные лицензии: Google Chrome и 7-Zip (LGPL, https://www.7-zip.org).
+6. Сторонние компоненты. Программа использует сторонние компоненты по их лицензиям, которые остаются в силе и не ограничиваются этим текстом: Qt for Python / PySide6 (LGPL-3.0, https://doc.qt.io/qtforpython-6/), lxml (BSD-3-Clause, https://lxml.de), Playwright for Python (Apache-2.0, https://playwright.dev/python/), Python (PSF License, https://docs.python.org/3/license.html), cryptography (Apache-2.0 or BSD-3-Clause, https://cryptography.io), openpyxl (MIT, https://openpyxl.readthedocs.io), et_xmlfile (MIT, https://foss.heptapod.net/openpyxl/et_xmlfile), qrcode (BSD-3-Clause, https://github.com/lincolnloop/python-qrcode), PyInstaller (GPL-2.0 с исключением для загрузчика, https://pyinstaller.org). Компоненты, которые используются с вашего компьютера по вашему запросу, тоже имеют собственные лицензии: Google Chrome и 7-Zip (LGPL, https://www.7-zip.org).
 
 7. Отсутствие гарантий. Программа предоставляется «как есть», без каких-либо гарантий. В пределах, разрешённых законом, автор не отвечает за ущерб, потерю данных, штрафы или последствия использования Программы.
 
-8. Сетевые сервисы. Программа обращается к внешним сервисам только для целей, описанных на страницах «О программе» и настроек: сверка форм отчётности с реестром форм ДПС и чтение кабинета ДПС по вашему запросу, получение выписки из банка по вашему ключу по вашему запросу, а также проверка обновлений на GitHub. Ваши данные хранятся только на вашем компьютере.
+8. Сетевые сервисы. Программа обращается к внешним сервисам только для целей, описанных на страницах «О программе» и настроек: сверка форм отчётности с реестром форм ДПС и чтение кабинета ДПС по вашему запросу, получение выписки из банка по вашему ключу по вашему запросу или когда вы включили ежедневную проверку, получение курса Национального банка Украины, отправка напоминаний о сроках через вашего бота Telegram или вашу почту, когда вы их включили, проверка ключа лицензии Pro на сервере лицензий, когда вы его вводите, а также проверка обновлений на GitHub. Ваши данные хранятся на вашем компьютере; включённые вами напоминания содержат сроки, название ФОП и последние цифры налогового номера.
 
 9. Прекращение. Эта лицензия автоматически прекращается, если вы нарушаете её условия. Тогда вы должны прекратить пользоваться Программой и удалить свои копии.
 
