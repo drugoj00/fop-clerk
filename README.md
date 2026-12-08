@@ -14,7 +14,7 @@ The program was formerly called FOP Helper.
 
 **Version 1.0.** [FOP-Clerk-1.0.exe](https://github.com/drugoj00/fop-clerk/releases/download/v1.0/FOP-Clerk-1.0.exe) · [Releases](https://github.com/drugoj00/fop-clerk/releases)
 
-SHA-256: `9926877b6e3d3dc7bfdf97a144d954ad563633c18ccad2bd63b0c1ee66616f33`
+SHA-256: `0c8bc82d4d0161e4ba1209b98817fcb40ff2501eca1d2eb8d62802618a92933c`
 
 User guide: [in English](https://drugoj00.github.io/fop-clerk-guide-en.html) · [in Ukrainian](https://drugoj00.github.io/fop-clerk-guide-uk.html) · [in Russian](https://drugoj00.github.io/fop-clerk-guide-ru.html). It is also inside the program: Help, User guide (F1).
 
@@ -60,11 +60,11 @@ Built-in user guide in the interface language (F1)
 
 Updates from inside the program: it checks GitHub once a day, and installs only after you agree
 
+AI tab (free): explains what to do and drafts a letter to the tax office. Works with your own account: Claude, ChatGPT, Gemini, DeepSeek, Grok, Mistral, OpenRouter or another compatible service. Paste your API key and pay the service you choose for your requests
+
 ### Pro version: 200 UAH a month or 2000 UAH a year (up to 5 FOPs, one computer)
 
 Bought inside the program: Help, Pro licence, Buy or renew Pro. [Price, terms of sale and refund](https://drugoj00.github.io/fop-clerk-offer.html) (in Ukrainian).
-
-AI plan (coming soon): 500 UAH a month or 5000 UAH a year. Everything in Pro plus the AI tab: explains what to do and drafts a letter to the tax office (up to 100 questions per 30 days; the question is sent to Anthropic)
 
 "Save to the cabinet" button: the finished document becomes a draft in the DPS cabinet; you sign and send it
 
