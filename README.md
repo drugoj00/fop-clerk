@@ -14,7 +14,7 @@ The program was formerly called FOP Helper.
 
 **Version 1.0.** [FOP-Clerk-1.0.exe](https://github.com/drugoj00/fop-clerk/releases/download/v1.0/FOP-Clerk-1.0.exe) · [Releases](https://github.com/drugoj00/fop-clerk/releases)
 
-SHA-256: `942fcf12e8e20caa5f2efcb66308a24fbc5e4185858e785b39b30438f5fb7fb5`
+SHA-256: `1947e5f4a524677c0e9a1959dad0ba9b7c7d018368c56de1db03a26cb8df1470`
 
 The installer is not yet signed with a publisher certificate: Windows may show a SmartScreen warning ("Unknown publisher"). Press "More info", then "Run anyway". Administrator rights are not needed to install.
 
