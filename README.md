@@ -14,7 +14,9 @@ The program was formerly called FOP Helper.
 
 **Version 1.0.** [FOP-Clerk-1.0.exe](https://github.com/drugoj00/fop-clerk/releases/download/v1.0/FOP-Clerk-1.0.exe) · [Releases](https://github.com/drugoj00/fop-clerk/releases)
 
-SHA-256: `1947e5f4a524677c0e9a1959dad0ba9b7c7d018368c56de1db03a26cb8df1470`
+SHA-256: `9926877b6e3d3dc7bfdf97a144d954ad563633c18ccad2bd63b0c1ee66616f33`
+
+User guide: [in English](https://drugoj00.github.io/fop-clerk-guide-en.html) · [in Ukrainian](https://drugoj00.github.io/fop-clerk-guide-uk.html) · [in Russian](https://drugoj00.github.io/fop-clerk-guide-ru.html). It is also inside the program: Help, User guide (F1).
 
 The installer is not yet signed with a publisher certificate: Windows may show a SmartScreen warning ("Unknown publisher"). Press "More info", then "Run anyway". Administrator rights are not needed to install.
 
@@ -25,6 +27,10 @@ Profile of the sole proprietor (single tax group 1-3 or the general system, VAT 
 Reports from your journal: single tax declarations with the SSC appendix, general system, VAT calculation; XML is checked against the official schema
 
 177 forms of the DPS cabinet with appendices, tax invoices included: profile data is filled in for you, codes are picked from reference lists
+
+Form search by words in Ukrainian or Russian, or by code
+
+In the forms, electronic delivery, the document number and the signer's position are filled in for you
 
 Before saving, the form edition is compared with the public form list of the DPS cabinet, and the program warns about a different edition
 
@@ -38,13 +44,31 @@ Single tax income limit control, calendar of deadlines and reminders at startup
 
 All your data in one backup file, restore, and a daily backup to a folder of your choice
 
-Sign in to the DPS electronic cabinet with your key (the password stays in memory only) and fill the profile from the cabinet
+Sign in to the DPS electronic cabinet with your key (the password is not sent anywhere; if you wish, it is remembered on this computer, encrypted by Windows) and fill the profile from the cabinet
 
 Interface in Ukrainian, Russian and English, light and dark themes
+
+Tray icon with deadline reminders, start with Windows, minimize to tray
+
+Daily reminder when your signature key is about to expire
+
+Changes in the law on the start screen and as a notification
+
+Profile data refreshes from the tax cabinet by itself (if you let it remember the password)
+
+Built-in user guide in the interface language (F1)
+
+Updates from inside the program: it checks GitHub once a day, and installs only after you agree
 
 ### Pro version: 200 UAH a month or 2000 UAH a year (up to 5 FOPs, one computer)
 
 Bought inside the program: Help, Pro licence, Buy or renew Pro. [Price, terms of sale and refund](https://drugoj00.github.io/fop-clerk-offer.html) (in Ukrainian).
+
+AI plan (coming soon): 500 UAH a month or 5000 UAH a year. Everything in Pro plus the AI tab: explains what to do and drafts a letter to the tax office (up to 100 questions per 30 days; the question is sent to Anthropic)
+
+"Save to the cabinet" button: the finished document becomes a draft in the DPS cabinet; you sign and send it
+
+Create tab: write in your own words what you need, the program shows the steps and opens the right form
 
 Several FOPs in one program
 
@@ -80,7 +104,7 @@ Logo, signature and a payment QR code on invoices
 - The program only prepares files: signing with a qualified electronic signature and filing are done by hand in the DPS electronic cabinet. Check every report before filing; the program is not tax advice
 - Documents prepared by the program, report row captions and form fields are in Ukrainian only
 - Banks need your own access key from the bank; PrivatBank, PUMB and monobank connections have been tested; reading real monobank transactions is not tested yet
-- Not verified yet: uploading a tax invoice and declarations to the cabinet, legal wording of the hints for every group and case, installation on all Windows editions
+- The DPS cabinet accepts the single-tax declaration files (import and the cabinet check show no errors). Not verified yet: signing and filing, uploading a tax invoice and the full general-system declaration package to the cabinet, legal wording of the hints for every group and case, installation on all Windows editions
 
 ## Support the project
 
