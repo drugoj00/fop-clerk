@@ -56,6 +56,8 @@ Changes in the law on the start screen and as a notification
 
 Profile data refreshes from the tax cabinet by itself (if you let it remember the password)
 
+Form schemas update by themselves, nothing extra to install: 7-Zip is built into the program
+
 Built-in user guide in the interface language (F1)
 
 Updates from inside the program: it checks GitHub once a day, and installs only after you agree
@@ -70,7 +72,7 @@ Bought inside the program: Help, Pro licence, Buy or renew Pro. [Price, terms of
 
 Create tab: write in your own words what you need, the program shows the steps and opens the right form
 
-Several FOPs in one program
+Several FOPs in one program; a new FOP is added right from the DPS cabinet by your key file: the program reads the name, tax ID, address, activity codes and group itself
 
 Unlimited bank statements with your key and a daily bank check
 
@@ -100,7 +102,7 @@ Logo, signature and a payment QR code on invoices
 
 - The free part is for one FOP; more FOPs and the paid features need Pro
 - Windows 10 (1809 or newer) or Windows 11, 64-bit; not from the Microsoft Store
-- Internet is needed to check forms and to work with banks and the DPS cabinet; signing in to the cabinet needs Google Chrome, updating report schemas needs 7-Zip
+- Internet is needed to check forms and to work with banks and the DPS cabinet; signing in to the cabinet needs Google Chrome or Edge
 - The program only prepares files: signing with a qualified electronic signature and filing are done by hand in the DPS electronic cabinet. Check every report before filing; the program is not tax advice
 - Documents prepared by the program, report row captions and form fields are in Ukrainian only
 - Banks need your own access key from the bank; PrivatBank, PUMB and monobank connections have been tested; reading real monobank transactions is not tested yet
