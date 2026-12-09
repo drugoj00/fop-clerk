@@ -102,7 +102,7 @@ Logo, signature and a payment QR code on invoices
 
 - The free part is for one FOP; more FOPs and the paid features need Pro
 - Windows 10 (1809 or newer) or Windows 11, 64-bit; not from the Microsoft Store
-- Internet is needed to check forms and to work with banks and the DPS cabinet; signing in to the cabinet needs Google Chrome or Edge
+- Internet is needed to check forms and to work with banks and the DPS cabinet; signing in to the cabinet needs Google Chrome, Edge or Opera (your default browser is used if it is one of them)
 - The program only prepares files: signing with a qualified electronic signature and filing are done by hand in the DPS electronic cabinet. Check every report before filing; the program is not tax advice
 - Documents prepared by the program, report row captions and form fields are in Ukrainian only
 - Banks need your own access key from the bank; PrivatBank, PUMB and monobank connections have been tested; reading real monobank transactions is not tested yet
