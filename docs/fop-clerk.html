@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FOP Clerk: програма для Windows для ФОП: звіти, форми кабінету ДПС, податки, строки</title>
+<meta name="description" content="FOP Clerk (раніше FOP Helper): програма для Windows для українських ФОП: звіти, форми кабінету ДПС, строки й податки. A Windows program for Ukrainian sole proprietors: tax reports and DPS cabinet forms. Программа для Windows для ФОП: отчёты и формы кабинета ДПС.">
+<link rel="canonical" href="https://drugoj00.github.io/fop-clerk.html">
+<meta property="og:title" content="FOP Clerk">
+<meta property="og:description" content="Програма для Windows для ФОП: сама заповнює звіти й форми кабінету ДПС.">
+<meta property="og:image" content="https://drugoj00.github.io/fop-social.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://drugoj00.github.io/fop-social.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://drugoj00.github.io/fop-clerk.html">
+<link rel="icon" href="fop.png">
+<style>
+:root{
+  --bg:#f2f7f6; --card:#ffffff; --ink:#0b1f26; --muted:#4a666b; --line:#d6e4e2;
+  --accent:#0f766e; --accent-ink:#ffffff; --hero1:#0b3b3a; --hero2:#0f766e; --hero-ink:#f2f7f6; --warn:#fff6e0; --warn-ink:#5c4300;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0d1a1e; --card:#13262b; --ink:#e8f1f0; --muted:#9db8b5; --line:#24404a;
+    --accent:#2dd4bf; --accent-ink:#06211f; --hero1:#06201f; --hero2:#0b4a47; --warn:#2a2410; --warn-ink:#f1dfa4;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+header.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:var(--hero-ink);padding:20px 0 64px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px}
+.brand img{width:44px;height:44px;border-radius:10px}
+.langs{display:flex;gap:6px}
+.langs button{background:rgba(255,255,255,.12);color:var(--hero-ink);border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:6px 12px;font:inherit;font-size:15px;cursor:pointer}
+.langs button[aria-pressed="true"]{background:#fff;color:#0b3b3a;border-color:#fff}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.15;margin:44px 0 12px;font-weight:700}
+.hero p.lead{font-size:clamp(18px,2.6vw,22px);max-width:720px;margin:0 0 28px;opacity:.95}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;background:#fff;color:#0b3b3a;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:12px;font-size:18px}
+.btn.ghost{background:transparent;color:var(--hero-ink);border:2px solid rgba(255,255,255,.6)}
+.small{font-size:15px;opacity:.9;margin-top:14px}
+main section{padding:44px 0 0}
+h2{font-size:28px;margin:0 0 16px;line-height:1.25}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.card b{display:block;margin-bottom:4px}
+.shots{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:start}
+.shots figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.shots img{width:100%;height:auto;border-radius:8px;display:block}
+.shots figcaption{font-size:15px;color:var(--muted);margin-top:8px}
+ol.steps{padding-left:22px;margin:0}
+ol.steps li{margin:8px 0}
+ul.plain{padding-left:22px;margin:0}
+ul.plain li{margin:6px 0}
+.note{background:var(--warn);color:var(--warn-ink);border-radius:12px;padding:14px 18px;margin-top:14px;font-size:16px}
+footer{margin-top:56px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+footer .links{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:10px}
+.donate{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.donate img{width:180px;height:180px;border-radius:10px;background:#fff;padding:6px}
+.donate .body{flex:1;min-width:240px}
+code#addr{display:block;word-break:break-all;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:8px 0;font:15px/1.4 Consolas,monospace}
+button#copy{background:var(--accent);color:var(--accent-ink);border:0;border-radius:10px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer}
+.donate p{margin:8px 0 0;font-size:15px;color:var(--muted)}
+.btn-card{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:700;border-radius:10px;padding:10px 18px;margin:8px 0}
+.donate+.donate{margin-top:14px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><img src="fop.png" alt="" width="44" height="44"><span data-i="name">FOP Clerk</span></div>
+      <div class="langs" role="group" aria-label="Language">
+        <button data-lang="en" aria-pressed="false">English</button>
+        <button data-lang="uk" aria-pressed="true">Українська</button>
+        <button data-lang="ru" aria-pressed="false">Русский</button>
+      </div>
+    </div>
+    <h1 data-i="h1"></h1>
+    <p class="lead" data-i="lead"></p>
+    <div class="btns">
+      <a class="btn" id="dl" href="https://github.com/drugoj00/fop-clerk/releases/latest" data-i="dl"></a>
+      <a class="btn ghost" href="https://github.com/drugoj00/fop-clerk" data-i="gh"></a>
+      <a class="btn ghost" href="https://t.me/FOP_clerk" data-i="tg"></a>
+      <a class="btn ghost" href="https://drugoj00.github.io/" data-i="back"></a>
+    </div>
+    <p class="small" data-i="dlnote"></p>
+  </div>
+</header>
+<main class="wrap">
+  <section><p data-i="c1"></p></section>
+  <section><h2 data-i="f_h"></h2><div class="grid" id="features"></div></section>
+  <section>
+    <h2 data-i="s_h"></h2>
+    <div class="shots">
+      <figure><img id="img_today" src="https://raw.githubusercontent.com/drugoj00/fop-clerk/main/screenshots/uk/01-today.png" alt="" width="1280" height="800" loading="lazy"><figcaption data-i="cap_today"></figcaption></figure>
+      <figure><img id="img_profile" src="https://raw.githubusercontent.com/drugoj00/fop-clerk/main/screenshots/uk/02-profile.png" alt="" width="1280" height="800" loading="lazy"><figcaption data-i="cap_profile"></figcaption></figure>
+      <figure><img id="img_income" src="https://raw.githubusercontent.com/drugoj00/fop-clerk/main/screenshots/uk/03-income.png" alt="" width="1280" height="800" loading="lazy"><figcaption data-i="cap_income"></figcaption></figure>
+      <figure><img id="img_calendar" src="https://raw.githubusercontent.com/drugoj00/fop-clerk/main/screenshots/uk/04-calendar.png" alt="" width="1280" height="800" loading="lazy"><figcaption data-i="cap_calendar"></figcaption></figure>
+      <figure><img id="img_forms" src="https://raw.githubusercontent.com/drugoj00/fop-clerk/main/screenshots/uk/05-forms.png" alt="" width="1280" height="800" loading="lazy"><figcaption data-i="cap_forms"></figcaption></figure>
+    </div>
+  </section>
+  <section><h2 data-i="pro_h"></h2><p data-i="pro_note"></p><ul class="plain" id="pro"></ul><p><a href="fop-clerk-offer.html" data-i="pro_link"></a></p><p><a href="fop-clerk-guide-uk.html">Інструкція користувача</a> · <a href="fop-clerk-guide-ru.html">Инструкция пользователя</a> · <a href="fop-clerk-guide-en.html">User guide</a></p></section>
+  <section><h2 data-i="st_h"></h2><ol class="steps" id="steps"></ol></section>
+  <section><h2 data-i="lm_h"></h2><ul class="plain" id="lims"></ul><div class="note" data-i="smart"></div></section>
+  <section id="donate">
+    <h2 data-i="d_h"></h2>
+    <p data-i="d_p"></p>
+    <p><a class="btn-card" id="star" href="https://github.com/drugoj00/fop-clerk" data-i="star_btn"></a><br><span data-i="star_p"></span></p>
+    <a class="btn-card" href="https://drugoj00.github.io/phone-in-window-with-sound/#donate" data-i="d_btn"></a>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="https://github.com/drugoj00/fop-clerk/releases/latest" data-i="f_rel"></a>
+      <a href="https://github.com/drugoj00/fop-clerk/issues" data-i="f_issue"></a>
+      <a href="https://t.me/FOP_clerk">Telegram</a>
+      <a href="https://t.me/PhoneInWindowSound">Telegram: more programs</a>
+      <a href="https://drugoj00.github.io/phone-in-window-with-sound/contacts.html" data-i="f_contacts"></a>
+      <a href="https://drugoj00.github.io/phone-in-window-with-sound/terms.html" data-i="f_terms"></a>
+      <a href="https://drugoj00.github.io/phone-in-window-with-sound/refund.html" data-i="f_refund"></a>
+      <a href="fop-clerk-offer.html" data-i="f_oferta"></a>
+    </div>
+    <div data-i="note"></div>
+  </div>
+</footer>
+<script>
+var I18N = {"en": {"name": "FOP Clerk", "title": "FOP Clerk: a Windows program for Ukrainian sole proprietors (FOP): reports, DPS cabinet forms, taxes, deadlines", "h1": "FOP Clerk: reports and forms for Ukrainian sole proprietors", "lead": "A Windows program that fills in your tax reports and DPS cabinet forms for you. It counts deadlines and taxes by your profile, keeps the income and expense journal and checks reports before saving them.", "dl": "Download for Windows", "gh": "View on GitHub", "back": "All our programs", "tg": "Telegram channel", "dlnote": "Version 1.0. Free for one FOP, no ads. Windows 10 (1809 or newer) and Windows 11, 64-bit. Interface in Ukrainian, Russian and English. Formerly FOP Helper.", "c1": "The program prepares the file and checks it; you upload it to the DPS cabinet and sign it there. The program signs and files nothing for you.", "f_h": "Features", "s_h": "Screenshots", "st_h": "Quick start", "lm_h": "Limitations and warnings", "feats": [["Profile of the sole proprietor", "Single tax group 1-3 or the general system, VAT payer, employees."], ["Reports from your journal", "Single tax declarations with the SSC appendix, general system, VAT calculation. XML is checked against the official schema."], ["177 DPS cabinet forms", "With appendices, tax invoices included: profile data is filled in for you, codes are picked from reference lists. Form search by words in Ukrainian or Russian, or by code. In the forms, electronic delivery, the document number and the signer's position are filled in for you."], ["Form edition", "Before saving it is compared with the public form list of the DPS cabinet, and the program warns about a different edition."], ["Invoices, acts, delivery notes", "PDF with the details from your profile."], ["Bank and CSV", "Statements from a CSV file, and from the bank with your own key (PrivatBank, monobank, PUMB; read only) once, up to a month."], ["Bookkeeping", "Income and expense journal, fixed assets with depreciation, the general system book, single tax limit control."], ["Deadlines and backups", "Calendar of deadlines and reminders at startup. All data in one backup file and restore. Your data stays on your computer."], "AI tab (free): explains what to do and drafts a letter to the tax office. Works with your own account: Claude, ChatGPT, Gemini, DeepSeek, Grok, Mistral, OpenRouter or another compatible service. Paste your API key and pay the service you choose for your requests"], "steps": ["Download the installer and run it. Administrator rights are not needed. Windows may show a SmartScreen warning because the installer is not signed with a publisher certificate yet: press \"More info\", then \"Run anyway\".", "Fill in the profile or use \"Fill from the DPS cabinet\".", "Add your income and expenses.", "Create the report, check the figures and save the XML file.", "Upload the file to the DPS electronic cabinet and sign it there."], "lims": ["The program only prepares files: signing and filing are done by hand in the DPS electronic cabinet.", "Signing in to the cabinet needs Google Chrome or Edge.", "Reading real monobank transactions is not tested yet; uploading a tax invoice and declarations to the cabinet is not verified yet.", "Documents prepared by the program are in Ukrainian only."], "smart": "Check every report before filing. The program is a helper and does not replace a tax consultation.", "d_h": "Support the project", "d_p": "If the program is useful to you, you can support its development by card, Google Pay or USDT.", "d_btn": "Donation options", "star_btn": "Star the repository on GitHub", "star_p": "It costs nothing and helps other people find the program.", "f_rel": "Releases", "f_issue": "Report a problem", "f_contacts": "Contacts", "f_terms": "Terms", "f_refund": "Refund", "f_oferta": "Offer", "note": "The source code is not published.", "cap_today": "Today", "cap_profile": "FOP profile", "cap_income": "Income", "cap_calendar": "Calendar", "pro_h": "Pro version", "pro_note": "200 UAH a month or 2000 UAH a year for a one-computer licence, up to 5 FOPs. Bought inside the program: Help, Pro licence.", "pro_link": "Price, terms of sale and refund (in Ukrainian)", "pro": ["Several FOPs in one program", "Unlimited bank statements with your key and a daily bank check", "Reporting for employees", "Deadline reminders by Telegram and email, even when the program is closed", "Income limit forecast: will it last to the end of the year", "Foreign currency income at the NBU rate", "Income book in Excel and PDF", "Logo, signature and a payment QR code on invoices", "\"Save to the cabinet\" button: the finished document becomes a draft in the DPS cabinet; you sign and send it", "Create tab: write in your own words what you need, the program shows the steps and opens the right form"], "cap_forms": "Cabinet forms"}, "uk": {"name": "FOP Clerk", "title": "FOP Clerk: програма для Windows для ФОП: звіти, форми кабінету ДПС, податки, строки", "h1": "FOP Clerk: звіти й форми для українських ФОП", "lead": "Програма для Windows, яка сама заповнює податкові звіти й форми кабінету ДПС. Вона рахує строки й податки за профілем, веде журнал доходів і витрат та перевіряє звіти перед збереженням.", "dl": "Завантажити для Windows", "gh": "Дивитись на GitHub", "back": "Усі наші програми", "tg": "Telegram-канал", "dlnote": "Версія 1.0. Безкоштовно для одного ФОП, без реклами. Windows 10 (1809 і новіша) та Windows 11, 64-біт. Інтерфейс українською, російською та англійською. Раніше FOP Helper.", "c1": "Програма готує файл і перевіряє його; вам лишається завантажити його в кабінет ДПС і підписати там. Програма нічого не підписує й не подає замість вас.", "f_h": "Можливості", "s_h": "Знімки екрана", "st_h": "Швидкий старт", "lm_h": "Обмеження й попередження", "feats": [["Профіль підприємця", "Єдиний податок 1-3 груп або загальна система, платник ПДВ, працівники."], ["Звіти з журналу", "Декларації єдиного податку з додатком щодо ЄСВ, загальна система, розрахунок ПДВ. XML перевіряється за офіційною схемою."], ["177 форм кабінету ДПС", "З додатками, зокрема податкові накладні: дані профілю підставляються самі, коди обираються з довідників. Пошук бланків за словами українською чи російською та за кодом. У бланках уже позначено отримання в електронному вигляді, вписані номер документа й посада."], ["Редакція форми", "Перед збереженням звіряється з відкритим списком форм кабінету ДПС, про іншу редакцію програма попереджає."], ["Рахунки, акти, накладні", "PDF з реквізитами з профілю."], ["Банк і CSV", "Виписка з файла CSV, а з банку за вашим ключем (ПриватБанк, monobank, ПУМБ; тільки читання) один раз, не більше ніж за місяць."], ["Облік", "Журнал доходів і витрат, основні засоби з амортизацією, книга для загальної системи, контроль ліміту єдиного податку."], ["Строки та копії", "Календар строків і нагадування під час запуску. Копія всіх даних в один файл і відновлення. Дані на вашому комп'ютері."], "Вкладка «ШІ» (безкоштовно): пояснює, що робити, і складає лист до податкової. Працює з вашим акаунтом: Claude, ChatGPT, Gemini, DeepSeek, Grok, Mistral, OpenRouter або інший сумісний сервіс. Вставляєте свій ключ API, за запити платите обраному сервісу"], "steps": ["Завантажте інсталятор і запустіть його. Права адміністратора не потрібні. Windows може показати попередження SmartScreen, бо інсталятор поки не підписаний сертифікатом видавця: натисніть «Докладніше», потім «Усе одно виконати».", "Заповніть профіль або скористайтеся «Заповнити з кабінету ДПС».", "Додайте свої доходи й витрати.", "Створіть звіт, перевірте цифри та збережіть XML-файл.", "Завантажте файл в електронний кабінет ДПС і підпишіть його там."], "lims": ["Програма лише готує файли: підпис і подання виконуються вручну в електронному кабінеті ДПС.", "Для входу в кабінет потрібен Google Chrome або Edge.", "Розбір справжніх операцій monobank ще не перевірено; завантаження податкової накладної та декларацій у кабінет не перевірено.", "Документи, які формує програма, лише українською."], "smart": "Перевіряйте кожен звіт перед поданням. Програма є помічником і не замінює податкову консультацію.", "d_h": "Підтримати проєкт", "d_p": "Якщо програма вам корисна, можна підтримати розробку банківською карткою, Google Pay або USDT.", "d_btn": "Варіанти підтримки", "star_btn": "Поставити зірку репозиторію на GitHub", "star_p": "Це нічого не коштує й допомагає іншим знайти програму.", "f_rel": "Релізи", "f_issue": "Повідомити про помилку", "f_contacts": "Контакти", "f_terms": "Умови", "f_refund": "Повернення", "f_oferta": "Оферта", "note": "Вихідний код не публікується.", "cap_today": "Сьогодні", "cap_profile": "Профіль ФОП", "cap_income": "Доходи", "cap_calendar": "Календар", "pro_h": "Версія Pro", "pro_note": "200 грн на місяць або 2000 грн на рік за ліцензію на один комп'ютер, до 5 ФОП. Купується прямо в програмі: «Довідка», «Ліцензія Pro…».", "pro_link": "Ціна, умови продажу та повернення", "pro": ["Кілька ФОП в одній програмі", "Виписка з банку за ключем без обмежень і щоденна перевірка банку", "Звітність за найманих працівників", "Нагадування про строки в Telegram і на пошту, навіть коли програму закрито", "Прогноз ліміту доходу: чи вистачить його до кінця року", "Дохід у валюті за курсом НБУ", "Книга доходів в Excel і PDF", "Логотип, підпис і QR-код оплати на рахунках", "Кнопка «Покласти в кабінет»: готовий документ стає чернеткою в кабінеті ДПС, підписуєте й надсилаєте ви", "Вкладка «Створити»: пишете своїми словами, що треба, програма показує кроки й відкриває потрібну форму"], "cap_forms": "Форми кабінету"}, "ru": {"name": "FOP Clerk", "title": "FOP Clerk: программа для Windows для ФОП: отчёты, формы кабинета ДПС, налоги, сроки", "h1": "FOP Clerk: отчёты и формы для украинских ФОП", "lead": "Программа для Windows, которая сама заполняет налоговые отчёты и формы кабинета ДПС. Она считает сроки и налоги по профилю, ведёт журнал доходов и расходов и проверяет отчёты перед сохранением.", "dl": "Скачать для Windows", "gh": "Смотреть на GitHub", "back": "Все наши программы", "tg": "Telegram-канал", "dlnote": "Версия 1.0. Бесплатно для одного ФОП, без рекламы. Windows 10 (1809 и новее) и Windows 11, 64-бит. Интерфейс на украинском, русском и английском. Раньше FOP Helper.", "c1": "Программа готовит файл и проверяет его; вам остаётся загрузить его в кабинет ДПС и подписать там. Программа ничего не подписывает и не подаёт вместо вас.", "f_h": "Возможности", "s_h": "Скриншоты", "st_h": "Быстрый старт", "lm_h": "Ограничения и предупреждения", "feats": [["Профиль предпринимателя", "Единый налог 1-3 групп или общая система, плательщик НДС, работники."], ["Отчёты из журнала", "Декларации единого налога с приложением по ЕСВ, общая система, расчёт НДС. XML проверяется по официальной схеме."], ["177 форм кабинета ДПС", "С приложениями, в том числе налоговые накладные: данные профиля подставляются сами, коды выбираются из справочников. Поиск бланков по словам на украинском или русском и по коду. В бланках уже отмечено получение в электронном виде, вписаны номер документа и должность."], ["Редакция формы", "Перед сохранением сверяется с открытым списком форм кабинета ДПС, о другой редакции программа предупреждает."], ["Счета, акты, накладные", "PDF с реквизитами из профиля."], ["Банк и CSV", "Выписка из файла CSV, а из банка по вашему ключу (ПриватБанк, monobank, ПУМБ; только чтение) один раз, не больше чем за месяц."], ["Учёт", "Журнал доходов и расходов, основные средства с амортизацией, книга для общей системы, контроль лимита единого налога."], ["Сроки и копии", "Календарь сроков и напоминания при запуске. Копия всех данных в один файл и восстановление. Данные на вашем компьютере."], "Вкладка «ИИ» (бесплатно): объясняет, что делать, и составляет письмо в налоговую. Работает с вашим аккаунтом: Claude, ChatGPT, Gemini, DeepSeek, Grok, Mistral, OpenRouter или другой совместимый сервис. Вставляете свой ключ API, за запросы платите выбранному сервису"], "steps": ["Скачайте установщик и запустите его. Права администратора не нужны. Windows может показать предупреждение SmartScreen, потому что установщик пока не подписан сертификатом издателя: нажмите «Подробнее», затем «Выполнить в любом случае».", "Заполните профиль или воспользуйтесь «Заполнить из кабинета ДПС».", "Добавьте свои доходы и расходы.", "Создайте отчёт, проверьте цифры и сохраните XML-файл.", "Загрузите файл в электронный кабинет ДПС и подпишите его там."], "lims": ["Программа только готовит файлы: подпись и подача выполняются вручную в электронном кабинете ДПС.", "Для входа в кабинет нужен Google Chrome или Edge.", "Разбор настоящих операций monobank ещё не проверен; загрузка налоговой накладной и деклараций в кабинет не проверена.", "Документы, которые формирует программа, только на украинском."], "smart": "Проверяйте каждый отчёт перед подачей. Программа является помощником и не заменяет налоговую консультацию.", "d_h": "Поддержать проект", "d_p": "Если программа вам полезна, можно поддержать разработку банковской картой, Google Pay или USDT.", "d_btn": "Варианты поддержки", "star_btn": "Поставить звезду репозиторию на GitHub", "star_p": "Это бесплатно и помогает другим людям найти программу.", "f_rel": "Релизы", "f_issue": "Сообщить об ошибке", "f_contacts": "Контакты", "f_terms": "Условия", "f_refund": "Возврат", "f_oferta": "Оферта", "note": "Исходный код не публикуется.", "cap_today": "Сегодня", "cap_profile": "Профиль ФОП", "cap_income": "Доходы", "cap_calendar": "Календарь", "pro_h": "Версия Pro", "pro_note": "200 грн в месяц или 2000 грн в год за лицензию на один компьютер, до 5 ФОП. Покупается прямо в программе: «Справка», «Лицензия Pro…».", "pro_link": "Цена, условия продажи и возврата", "pro": ["Несколько ФОП в одной программе", "Выписка из банка по ключу без ограничений и ежедневная проверка банка", "Отчётность за наёмных работников", "Напоминания о сроках в Telegram и на почту, даже когда программа закрыта", "Прогноз лимита дохода: хватит ли его до конца года", "Доход в валюте по курсу НБУ", "Книга доходов в Excel и PDF", "Логотип, подпись и QR-код оплаты на счетах", "Кнопка «Положить в кабинет»: готовый документ становится черновиком в кабинете налоговой, подписываете и отправляете вы", "Вкладка «Создать»: пишете своими словами, что нужно, программа показывает шаги и открывает нужную форму"], "cap_forms": "Формы кабинета"}};
+var RAWB = "https://raw.githubusercontent.com/drugoj00/fop-clerk/main/screenshots/";
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function setLang(l){
+  var d = I18N[l] || I18N.uk;
+  document.documentElement.lang = l;
+  document.title = d.title;
+  var nodes = document.querySelectorAll("[data-i]");
+  for (var i = 0; i < nodes.length; i++){ var k = nodes[i].getAttribute("data-i"); if (d[k] != null) nodes[i].textContent = d[k]; }
+  document.getElementById("features").innerHTML = d.feats.map(function(f){return '<div class="card"><b>'+esc(f[0])+'</b>'+esc(f[1])+'</div>'}).join("");
+  document.getElementById("pro").innerHTML = d.pro.map(function(s){return '<li>'+esc(s)+'</li>'}).join("");
+  document.getElementById("steps").innerHTML = d.steps.map(function(s){return '<li>'+esc(s)+'</li>'}).join("");
+  document.getElementById("lims").innerHTML = d.lims.map(function(s){return '<li>'+esc(s)+'</li>'}).join("");
+  var map = {today:"01-today", profile:"02-profile", income:"03-income", calendar:"04-calendar", forms:"05-forms"};
+  Object.keys(map).forEach(function(k){ document.getElementById("img_"+k).src = RAWB + l + "/" + map[k] + ".png"; });
+  var b = document.querySelectorAll(".langs button");
+  for (var j = 0; j < b.length; j++) b[j].setAttribute("aria-pressed", b[j].getAttribute("data-lang") === l ? "true" : "false");
+  try { localStorage.setItem("piws-lang", l); } catch (e) {}
+}
+(function () { try { var x = new XMLHttpRequest(); x.open("GET", "https://api.github.com/repos/drugoj00/fop-clerk/releases/latest"); x.onload = function () { try { var r = JSON.parse(x.responseText), a = r.assets || []; for (var i = 0; i < a.length; i++) { if (/\.exe$/i.test(a[i].name)) { document.getElementById("dl").href = a[i].browser_download_url; break; } } } catch (e) {} }; x.send(); } catch (e) {} })();
+(function(){
+  var b = document.querySelectorAll(".langs button");
+  for (var i = 0; i < b.length; i++) b[i].addEventListener("click", function(){ setLang(this.getAttribute("data-lang")); });
+  var l = null;
+  try { l = localStorage.getItem("piws-lang"); } catch (e) {}
+  if (!I18N[l]) { var n = (navigator.language || "uk").slice(0, 2).toLowerCase(); l = n === "ru" || n === "be" ? "ru" : (n === "en" ? "en" : "uk"); }
+  setLang(l);
+})();
+</script>
+</body>
+</html>
