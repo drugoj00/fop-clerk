@@ -14,7 +14,7 @@ The program was formerly called FOP Helper.
 
 **Version 1.0.** [FOP-Clerk-1.0.exe](https://github.com/drugoj00/fop-clerk/releases/download/v1.0/FOP-Clerk-1.0.exe) · [Releases](https://github.com/drugoj00/fop-clerk/releases)
 
-SHA-256: `0c8bc82d4d0161e4ba1209b98817fcb40ff2501eca1d2eb8d62802618a92933c`
+SHA-256: `09f6862894e413db5ef2e66ea05d73a3a28d19a6dc2c43d29684d9ce9c8ca90c`
 
 User guide: [in English](https://drugoj00.github.io/fop-clerk-guide-en.html) · [in Ukrainian](https://drugoj00.github.io/fop-clerk-guide-uk.html) · [in Russian](https://drugoj00.github.io/fop-clerk-guide-ru.html). It is also inside the program: Help, User guide (F1).
 
@@ -36,7 +36,7 @@ Before saving, the form edition is compared with the public form list of the DPS
 
 Invoices, acts and delivery notes as PDF with the details from your profile
 
-Statements from a CSV file, and from the bank with your own key (PrivatBank, monobank, PUMB; read only) once, up to a month
+Statements from a file (CSV, Excel, HTML table), and from the bank with your own key (PrivatBank, monobank, PUMB; read only) once, up to a month
 
 Fixed asset register with depreciation and the income and expense book for the general system
 
@@ -74,7 +74,7 @@ Create tab: write in your own words what you need, the program shows the steps a
 
 Several FOPs in one program; a new FOP is added right from the DPS cabinet by your key file: the program reads the name, tax ID, address, activity codes and group itself
 
-Unlimited bank statements with your key and a daily bank check
+Unlimited bank statements with your key, each entry marked with its bank and a daily bank check
 
 Reporting for employees
 
