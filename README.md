@@ -46,6 +46,8 @@ All your data in one backup file, restore, and a daily backup to a folder of you
 
 Sign in to the DPS electronic cabinet with your key (the password is not sent anywhere; if you wish, it is remembered on this computer, encrypted by Windows) and fill the profile from the cabinet
 
+Sign in to the DPS cabinet with PrivatBank's cloud signature (Privat SmartID): the sign-in is confirmed on your phone, the program never sees the password or the key
+
 Interface in Ukrainian, Russian and English, light and dark themes
 
 Tray icon with deadline reminders, start with Windows, minimize to tray
@@ -73,6 +75,8 @@ Bought inside the program: Help, Pro licence, Buy or renew Pro. [Price, terms of
 Create tab: write in your own words what you need, the program shows the steps and opens the right form
 
 Several FOPs in one program; a new FOP is added right from the DPS cabinet by your key file: the program reads the name, tax ID, address, activity codes and group itself
+
+Bank check while the program is running (Pro): once an hour the program reads the statement and shows a small window by the clock when money arrives
 
 Unlimited bank statements with your key, each entry marked with its bank and a daily bank check
 
