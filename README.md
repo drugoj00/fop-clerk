@@ -4,7 +4,7 @@
 
 # FOP Clerk
 
-A Windows program for Ukrainian sole proprietors (FOP) that fills in your tax reports for you. It takes the data from your income and expense journal and your profile, fills in the forms of the DPS electronic cabinet, counts deadlines and taxes, and before saving checks that the form edition is still current. You only upload the finished file to the cabinet and sign it there. Everything runs on your computer; the program signs and submits nothing.
+A Windows program for Ukrainian sole proprietors (FOP) that fills in your tax reports for you. It takes the data from your income and expense journal and your profile, fills in the forms of the DPS electronic cabinet, counts deadlines and taxes, and before saving checks that the form edition is still current. You upload the finished file to the cabinet and sign it there yourself, or (Pro) submit it right from the program with the "Sign and submit" button. Everything runs on your computer; nothing is signed or submitted without your consent.
 
 The program was formerly called FOP Helper.
 
@@ -12,9 +12,9 @@ The program was formerly called FOP Helper.
 
 ## Download
 
-**Version 1.0.** [FOP-Clerk-1.0.exe](https://github.com/drugoj00/fop-clerk/releases/download/v1.0/FOP-Clerk-1.0.exe) · [Releases](https://github.com/drugoj00/fop-clerk/releases)
+**Version 2.0.** [FOP-Clerk-2.0.exe](https://github.com/drugoj00/fop-clerk/releases/download/v2.0/FOP-Clerk-2.0.exe) · [Releases](https://github.com/drugoj00/fop-clerk/releases)
 
-SHA-256: `09f6862894e413db5ef2e66ea05d73a3a28d19a6dc2c43d29684d9ce9c8ca90c`
+SHA-256: `45548c94b664c5da017db6266d36b198a7f96f61891b2f7e72090853e44b9ad2`
 
 User guide: [in English](https://drugoj00.github.io/fop-clerk-guide-en.html) · [in Ukrainian](https://drugoj00.github.io/fop-clerk-guide-uk.html) · [in Russian](https://drugoj00.github.io/fop-clerk-guide-ru.html). It is also inside the program: Help, User guide (F1).
 
@@ -70,6 +70,8 @@ AI tab (free): explains what to do and drafts a letter to the tax office. Works 
 
 Bought inside the program: Help, Pro licence, Buy or renew Pro. [Price, terms of sale and refund](https://drugoj00.github.io/fop-clerk-offer.html) (in Ukrainian).
 
+"Sign and submit" button: the report with its annexes is signed with your key and submitted right from the program, after you agree
+
 "Save to the cabinet" button: the finished document becomes a draft in the DPS cabinet; you sign and send it
 
 Create tab: write in your own words what you need, the program shows the steps and opens the right form
@@ -99,6 +101,8 @@ Logo, signature and a payment QR code on invoices
 ![Income](screenshots/en/03-income.png)
 ![Calendar](screenshots/en/04-calendar.png)
 ![Cabinet forms](screenshots/en/05-forms.png)
+![Report](screenshots/en/06-report.png)
+![Check window before submitting](screenshots/en/07-sign.png)
 
 (The data in the screenshots is made up.)
 
@@ -107,10 +111,10 @@ Logo, signature and a payment QR code on invoices
 - The free part is for one FOP; more FOPs and the paid features need Pro
 - Windows 10 (1809 or newer) or Windows 11, 64-bit; not from the Microsoft Store
 - Internet is needed to check forms and to work with banks and the DPS cabinet; signing in to the cabinet needs Google Chrome, Edge or Opera (your default browser is used if it is one of them)
-- The program only prepares files: signing with a qualified electronic signature and filing are done by hand in the DPS electronic cabinet. Check every report before filing; the program is not tax advice
+- Without your consent the program signs and submits nothing. Submitting from the program has been checked in the cabinet up to the signing button; a full submission is not verified yet. Check every report before filing; the program is not tax advice
 - Documents prepared by the program, report row captions and form fields are in Ukrainian only
 - Banks need your own access key from the bank; PrivatBank, PUMB and monobank connections have been tested; reading real monobank transactions is not tested yet
-- The DPS cabinet accepts the single-tax declaration files (import and the cabinet check show no errors). Not verified yet: signing and filing, uploading a tax invoice and the full general-system declaration package to the cabinet, legal wording of the hints for every group and case, installation on all Windows editions
+- The DPS cabinet accepts the single-tax declaration files (import and the cabinet check show no errors). Not verified yet: a full submission from the program, uploading a tax invoice and the full general-system declaration package to the cabinet, legal wording of the hints for every group and case, installation on all Windows editions
 
 ## Support the project
 
