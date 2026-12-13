@@ -14,7 +14,7 @@ The program was formerly called FOP Helper.
 
 **Version 2.0.** [FOP-Clerk-2.0.exe](https://github.com/drugoj00/fop-clerk/releases/download/v2.0/FOP-Clerk-2.0.exe) · [Releases](https://github.com/drugoj00/fop-clerk/releases)
 
-SHA-256: `45548c94b664c5da017db6266d36b198a7f96f61891b2f7e72090853e44b9ad2`
+SHA-256: `88bfaf8baf2bd5ec882ef6e6ac2c26fc2ab54cdf8268fe1eca31343a5856e2e3`
 
 User guide: [in English](https://drugoj00.github.io/fop-clerk-guide-en.html) · [in Ukrainian](https://drugoj00.github.io/fop-clerk-guide-uk.html) · [in Russian](https://drugoj00.github.io/fop-clerk-guide-ru.html). It is also inside the program: Help, User guide (F1).
 
@@ -66,6 +66,8 @@ Updates from inside the program: it checks GitHub once a day, and installs only 
 
 AI tab (free): explains what to do and drafts a letter to the tax office. Works with your own account: Claude, ChatGPT, Gemini, DeepSeek, Grok, Mistral, OpenRouter or another compatible service. Paste your API key and pay the service you choose for your requests
 
+DPS receipts: shows whether each filed report was accepted, lets you view, save and print the receipts and tells you when they arrive
+
 ### Pro version: 200 UAH a month or 2000 UAH a year (up to 5 FOPs, one computer)
 
 Bought inside the program: Help, Pro licence, Buy or renew Pro. [Price, terms of sale and refund](https://drugoj00.github.io/fop-clerk-offer.html) (in Ukrainian).
@@ -103,6 +105,7 @@ Logo, signature and a payment QR code on invoices
 ![Cabinet forms](screenshots/en/05-forms.png)
 ![Report](screenshots/en/06-report.png)
 ![Check window before submitting](screenshots/en/07-sign.png)
+![Receipts](screenshots/en/08-receipts.png)
 
 (The data in the screenshots is made up.)
 
@@ -112,6 +115,7 @@ Logo, signature and a payment QR code on invoices
 - Windows 10 (1809 or newer) or Windows 11, 64-bit; not from the Microsoft Store
 - Internet is needed to check forms and to work with banks and the DPS cabinet; signing in to the cabinet needs Google Chrome, Edge or Opera (your default browser is used if it is one of them)
 - Without your consent the program signs and submits nothing. Submitting from the program has been checked in the cabinet up to the signing button; a full submission is not verified yet. Check every report before filing; the program is not tax advice
+- Receipt pop-ups after a real submission from the program and printing a receipt on a printer are not verified yet
 - Documents prepared by the program, report row captions and form fields are in Ukrainian only
 - Banks need your own access key from the bank; PrivatBank, PUMB and monobank connections have been tested; reading real monobank transactions is not tested yet
 - The DPS cabinet accepts the single-tax declaration files (import and the cabinet check show no errors). Not verified yet: a full submission from the program, uploading a tax invoice and the full general-system declaration package to the cabinet, legal wording of the hints for every group and case, installation on all Windows editions
