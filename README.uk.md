@@ -14,7 +14,7 @@
 
 **Версія 2.0.** [FOP-Clerk-2.0.exe](https://github.com/drugoj00/fop-clerk/releases/download/v2.0/FOP-Clerk-2.0.exe) · [Релізи](https://github.com/drugoj00/fop-clerk/releases)
 
-SHA-256: `88bfaf8baf2bd5ec882ef6e6ac2c26fc2ab54cdf8268fe1eca31343a5856e2e3`
+SHA-256: `4bb0f7547515820ba131188afba7445059d8df7696b04c15b040d886e949deaa`
 
 Інструкція: [українською](https://drugoj00.github.io/fop-clerk-guide-uk.html) · [російською](https://drugoj00.github.io/fop-clerk-guide-ru.html). Вона є й у програмі: «Довідка», «Інструкція» (F1).
 
