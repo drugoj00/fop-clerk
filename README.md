@@ -14,7 +14,7 @@ The program was formerly called FOP Helper.
 
 **Version 2.0.** [FOP-Clerk-2.0.exe](https://github.com/drugoj00/fop-clerk/releases/download/v2.0/FOP-Clerk-2.0.exe) · [Releases](https://github.com/drugoj00/fop-clerk/releases)
 
-SHA-256: `65f40e449a2d81347027725fd289600bb3a79ac88d4f14198a46ec2e984a61ef`
+SHA-256: `fc3d93650f65c5116955c9aa14d439567ea8c306dbaa468872da61068b2c2be9`
 
 User guide: [in English](https://drugoj00.github.io/fop-clerk-guide-en.html) · [in Ukrainian](https://drugoj00.github.io/fop-clerk-guide-uk.html) · [in Russian](https://drugoj00.github.io/fop-clerk-guide-ru.html). It is also inside the program: Help, User guide (F1).
 
